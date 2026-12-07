@@ -30,7 +30,7 @@ export default function App() {
     id: 'default-01',
     name: currentRole === 'student' ? 'ارشیا' : 'سارا',
     role: currentRole,
-    avatar: '/__l5e/assets-v1/d020c4ee-6d67-45a9-9b78-5888ba632b03/prototype-gaming.jpg',
+    avatar: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
     xp: 1200,
     level: 2,
     streakDays: 7,
